@@ -24,7 +24,7 @@ Me chamo Kevin Ferreira da Silva, tenho 20 anos e sou natural do Rio Grande do S
 ### 🔗 Contato
 
 <p align="left">
-    <a href="https://www.linkedin.com/in/SEU-LINK-AQUI" target="_blank">
+    <a href="[https://www.linkedin.com/in/SEU-LINK-AQUI](https://www.linkedin.com/in/kevin-ferreira-6926b3279/)" target="_blank">
         <img alt="LinkedIn" title="LinkedIn" src="https://img.shields.io/badge/-LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
     </a>
     <a href="https://www.instagram.com/keviinferreira._/" target="_blank">
